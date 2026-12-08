@@ -55,7 +55,7 @@ getElementsByTagName()  | tag / elemen (p/h1/article)
 querySelector()         | selector CSS pertama
 querySelectorAll()      | semua selector CSS
 
-
+# Materi 7
 
 operator
 - Arithmetic
@@ -110,6 +110,7 @@ textContent = Mengubah teks saja
     Target: peserta paham variabel, tipe data, dan operator lewat DevTools Console 
 (console.log), sebagai fondasi sebelum masuk DOM.
 ==============================================================
+
 
 getElementById()         -> sudah sebelumnya berdasarkan id yang ada di elemen
 getElementsByClassName() ->
@@ -200,6 +201,12 @@ textBox.addEventListener("input", function () {
     nama.textContent = textBox.value;
 });
 
+
+
+
+
+# Materi 8
+
 function cek(){
     let nama=document.getElementById("username").value
     let pass=document.getElementById("password").value
@@ -259,6 +266,8 @@ function cekUser(){
 }
 cekUser()
 '
+======================
+Materi 9
 ======================
 Loop Array
 - array bisa berbeda tipe data

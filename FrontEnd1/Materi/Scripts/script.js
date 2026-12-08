@@ -39,7 +39,7 @@ let paragraf2 = document.querySelectorAll("p");
 console.log(paragraf2)
 
 // ==================================================================
-
+// materi 7
 let titleStyle = document.getElementById("title");
 document.body.style.backgroundColor = "lightblue";
 titleStyle.style.color = "purple";
@@ -49,9 +49,14 @@ function changeTitle() {
     document.getElementById("title").textContent =
         "Welcome to My World!";}
 
-function ubahNama(){
+function ubahNama2(){
     let name = document.getElementById("textInput2").value
-    document.getElementById("nama").textContent =name;
+    document.getElementById("nama2").textContent =name;
+}
+
+function ubahNama1(){
+    let name = document.getElementById("textInput1").value
+    document.getElementById("nama1").textContent =name;
 }
 
 function showArticle(artId){
@@ -71,9 +76,25 @@ function goto(art){
         }
     );
 }
+//================================================================
+// Materi 8
+{/* <input type="text" id="username">
+<button onclick="cekLogin()">Login</button>
+
+<script>
+function cekLogin() {
+    let username = document.getElementById("username").value;
+
+    if (username === "admin") {
+        window.location.href = "dashboard.html";
+    } else {
+        alert("Username salah!");
+    }
+}
+</script> */}
 
 // ==================================================================
-// Loop
+// Loop 9
 
 for (let i = 1; i <= 5; i++) {
     console.log(i , "counting");
@@ -96,6 +117,10 @@ function segitiga(){
     }
 }
 segitiga()
+
+
+// ===============================
+// Materi 10 & 8
 
 let user=[
     ["admin","admin"],
